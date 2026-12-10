@@ -1,6 +1,6 @@
 {
-  "version": "1.6.5",
-  "build": 126,
-  "page": "https://github.com/NOxygen59/kyokasho/releases/tag/v1.6.5",
-  "notes": "Correctifs de la refonte : un livre fermé est de nouveau libéré, la recherche trouve aussi le texte de la mise en page IA, Reprendre se replie en pastilles."
+  "version": "1.6.8",
+  "build": 129,
+  "page": "https://github.com/NOxygen59/kyokasho/releases/tag/v1.6.8",
+  "notes": "Journal de diagnostic lisible : bilan et filtres du journal, partage nettoyé, cinq nouveaux thèmes, fenêtres étroites, import et export plus sûrs."
 }
